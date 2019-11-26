@@ -20,7 +20,7 @@ Tiempo después de realizar esta planificación nos dimos cuenta de que esta era
 
 ****Planificación según el Proceso Unificado de Desarrollo (Versión 1.3)****
 
-En esta última versión se corrigió en cierta parte el problema anterior mediante una reestimación del tiempo aproximado que nos conllevaría cada 
+En esta última versión se corrigió parcialmente el problema anterior mediante una reestimación del tiempo aproximado que nos conllevaría desarrollar cada Caso de Uso. Un gran error por nuestra parte ha sido el hecho de no corregir este error de forma total, para poder concluir el proyecto antes de la fecha de entrega de la práctica. Para esto tendríamos que haber dejado terminada de forma definitiva la planificación mucho antes, para así poder contar con mayor margen de tiempo para ejecutar el proyecto.
 
 ### **Ejecución del proyecto**
 ### **Gestión de la Configuración del proyecto**
