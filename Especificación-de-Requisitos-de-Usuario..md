@@ -1,6 +1,8 @@
 ### **ESPECIFICACIÓN DE REQUISITOS**
 
-A continuación se muestran los requisitos que el sistema deberá de cubrir:
+El enlace al documento de la especificación de requisitos es el siguiente [Documento Requisitos](https://drive.google.com/file/d/1lwQS50q-x-oSi5Uj6okp2GVHnqNHOwgJ/view?usp=sharing)
+
+A continuación se muestran los requisitos que el sistema deberá de cubrir de manera más informal:
 
  **1. Reservar box**
      
