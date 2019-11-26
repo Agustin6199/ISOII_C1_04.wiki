@@ -23,5 +23,8 @@ Tiempo después de realizar esta planificación nos dimos cuenta de que esta era
 En esta última versión se corrigió parcialmente el problema anterior mediante una reestimación del tiempo aproximado que nos conllevaría desarrollar cada Caso de Uso. Un gran error por nuestra parte ha sido el hecho de no corregir este error de forma total, para poder concluir el proyecto antes de la fecha de entrega de la práctica. Para esto tendríamos que haber dejado terminada de forma definitiva la planificación mucho antes, para así poder contar con mayor margen de tiempo para ejecutar el proyecto.
 
 ### **Ejecución del proyecto**
+
+Una vez tuvimos la planificación bien definida, nos pusimos a desarrollar las diferentes iteraciones que componen el desarrollo del proyecto según la planificación. Para ello realizamos (En las fechas indicadas según la agenda de la planificación) los diferentes diagramas necesarios en Visual Paradigm, la implementación en Eclipse del código generado en el correspondiente módulo de Maven, y la posterior subida a la rama correspondiente del repositorio de Github de la nueva versión del código. Una vez teníamos el código subido a nuestra rama de Github, realizabamos un Pull Request para hacer Merge de la rama de la iteración con la rama Master. Dicho Pull Request era autorizado por la Configuration Management Control Board para proceder a la integración del código en el código final.
+
 ### **Gestión de la Configuración del proyecto**
 ### **Evaluación de la Calidad**
