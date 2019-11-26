@@ -4,7 +4,8 @@ En este apartado de la Wiki de nuestro proyecto, se va a proceder a enumerar tod
 
 El primer aspecto de la práctica que tratamos fue el desarrollo del contexto de nuestra empresa denominada IsoWare
 
-**### Planificación del proyecto**
-**### Ejecución del proyecto**
-**### Gestion de la Configuración del proyecto**
-**### Evaluación de la Calidad**
+### **Planificación del proyecto**
+
+### **Ejecución del proyecto**
+### **Gestión de la Configuración del proyecto**
+### **Evaluación de la Calidad**
