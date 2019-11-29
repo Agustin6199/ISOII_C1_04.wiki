@@ -3,6 +3,14 @@ En este apartado de la Wiki de nuestro proyecto, se va a proceder a enumerar tod
 ### **Nuestra Empresa**
 
 El primer aspecto de la práctica que tratamos fue el desarrollo del contexto de nuestra empresa denominada IsoWare.
+IsoWare se dedica a la venta de licencias de software gracias al desarrollo de aplicaciones.
+
+### **Plan económico**
+
+Hemos calculado el coste de la inversión inicial para establecer la empresa y el coste mensual tanto de personal como la oficina. Podemos encontrar la planificacion en el siguiente enlace:
+
+[Planificación económica de la empresa]
+(https://sites.google.com/view/iso-ware/empresa/plan-econ%C3%B3mico)
 
 ### **Planificación del proyecto**
 
