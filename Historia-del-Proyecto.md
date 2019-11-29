@@ -27,4 +27,7 @@ En esta última versión se corrigió parcialmente el problema anterior mediante
 Una vez tuvimos la planificación bien definida, nos pusimos a desarrollar las diferentes iteraciones que componen el desarrollo del proyecto según la planificación. Para ello realizamos (En las fechas indicadas según la agenda de la planificación) los diferentes diagramas necesarios en Visual Paradigm, la implementación en Eclipse del código generado en el correspondiente módulo de Maven, y la posterior subida a la rama correspondiente del repositorio de Github de la nueva versión del código. Una vez teníamos el código subido a nuestra rama de Github, realizabamos un Pull Request para hacer Merge de la rama de la iteración con la rama Master. Dicho Pull Request era autorizado por la Configuration Management Control Board para proceder a la integración del código en el código final.
 
 ### **Gestión de la Configuración del proyecto**
+
+La planificación de las actividades descritas en el CM se han completado tarde por lo tanto no se ha seguido esta planificación.
+
 ### **Evaluación de la Calidad**
