@@ -34,4 +34,12 @@ En el siguiente enlace podemos encontrar el Plan de Gestión de la Configuració
 
 [Plan de Gestión de la Configuración](https://drive.google.com/file/d/1ih1wKPzVlQFDzgNNAjCVKuunc9cl9uDd/view)
 
-### **Evaluación de la Calidad**
+### **Calidad**
+
+En el ámbito de la calidad se han realizado dos documentos con el fin de analizar y evaluar la calidad tanto a nivel de producto como a nivel de proceso. Para el análisis de las características de calidad que consideramos más relevantes para nuestro producto se ha definido el siguiente documento:
+
+[Documento de Calidad del Producto Software](https://drive.google.com/file/d/1wKa8XbnjAetfwT2rQErt3pKj5rvE-TwQ/view)´
+
+En el otro lado tenemos el siguiente documento, en el cual se ha evaluado la madurez de nuestra organización desde un punto de vista muy exploratorio. Creemos que este documento podría estar bastante mejor definido, aunque lo hemos hecho lo mejor que hemos podido.
+
+[Documento de Evaluación de la Madurez de la Empresa](https://drive.google.com/file/d/1Ar27tXO5ai9Bk0Yi6rsNOn2FYH4A38Nv/view)
