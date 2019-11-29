@@ -10,16 +10,15 @@ Una vez establecimos el contexto de nuestra empresa, nos dispusimos a realizar l
 
 A la hora de realizar la planificación del proyecto, lo primero que hicimos fue capturar los diferentes Requisitos Funcionales del texto proporcionado en el enunciado de la práctica, los cuales han sido identificados y detallados en el correspondiente documento de especificación de requisitos que podemos encontrar en el siguiente enlace: 
 
-**Documento de Especificación de Requisitos**.
+[Documento de Especificación de Requisitos](https://drive.google.com/file/d/1lwQS50q-x-oSi5Uj6okp2GVHnqNHOwgJ/view).
 
 Una vez contamos con el anterior documento redactado asignamos cada requisito funcional a un caso de uso, y establecimos una serie de supuestos previos los cuales han sido considerados a lo largo de la planificación realizada. Una vez establecidos estos supuestos, hicimos una estimación sobre el tiempo aproximado que nos llevaría desarrollar cada Caso de Uso. Con todos los elementos mencionados anteriormente se llevo a cabo la primera versión de la  planificación del proyecto que podemos encontrar en el siguiente enlace:
 
-**Planificación según el Proceso Unificado de Desarrollo (Versión 1.0)**
+[Planificación según el Proceso Unificado de Desarrollo (Versión 1.1)](https://drive.google.com/file/d/1dk5CjaudYW8aguILm4WHK5oCfWJY9nUf/view)
 
 Tiempo después de realizar esta planificación nos dimos cuenta de que esta era incorrecta ya que la fecha de finalización del proyecto estaba a más de un mes de diferencia de la fecha de entrega de la práctica, por lo que modificamos esta planificación hasta obtener la última versión, la cual ha guiado todo el proyecto. Esta última versión podemos encontrarla en el siguiente enlace:
 
-****Planificación según el Proceso Unificado de Desarrollo (Versión 1.3)****
-
+[Planificación según el Proceso Unificado de Desarrollo (Versión 1.3)](https://drive.google.com/file/d/1Z3dvfihBhMLfxG4-v0y9rAIcHquaG0OK/view)
 En esta última versión se corrigió parcialmente el problema anterior mediante una reestimación del tiempo aproximado que nos conllevaría desarrollar cada Caso de Uso. Un gran error por nuestra parte ha sido el hecho de no corregir este error de forma total, para poder concluir el proyecto antes de la fecha de entrega de la práctica. Para esto tendríamos que haber dejado terminada de forma definitiva la planificación mucho antes, para así poder contar con mayor margen de tiempo para ejecutar el proyecto.
 
 ### **Ejecución del proyecto**
