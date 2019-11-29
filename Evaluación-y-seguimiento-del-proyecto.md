@@ -1,0 +1,1 @@
+La planificación de las actividades descritas en el CM se han completado tarde por lo tanto no se ha seguido esta planificación.
