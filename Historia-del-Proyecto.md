@@ -4,14 +4,20 @@ En este apartado de la Wiki de nuestro proyecto, se va a proceder a enumerar tod
 
 El primer aspecto de la práctica que tratamos fue el desarrollo del contexto de nuestra empresa denominada IsoWare.
 IsoWare se dedica a la venta de licencias de software gracias al desarrollo de aplicaciones.
+Para el desarrollo de software utilizaremos como Metodología de Desarrollo el Proceso Unificado de Desarrollo que sigue un Modelo de Ciclo de Vida iterativo e incremental, basado en Casos de Uso y centrado en la Arquitectura.
+A fin de seguir unos estándares y buenas prácticas nuestra empresa sigue el Modelo de Referencia de Procesos ISO/IEC 12207:2017 para el ciclo de vida del Software.
+A partir de aquí, hemos definido los procesos del ciclo de vida del Software que nuestra empresa va a aplicar:
+
+[Documentación de los procesos](https://drive.google.com/drive/folders/1luaf-8Z0NxVB64c8hAl_5cKgEafvTpba)
 
 ### **Plan económico**
 
-Hemos calculado el coste de la inversión inicial para establecer la empresa y el coste mensual tanto de personal como de la oficina. Podemos encontrar ambas planificaciones en el siguiente enlace:
+A la hora de establecer la empresa y mantenerla es importante el apartado económico.
+Aqui hemos calculado el coste de la inversión inicial para establecer la empresa y el coste mensual tanto de personal como de la oficina. Podemos encontrar ambas planificaciones en el siguiente enlace:
 
-[Planificación económica inicial](https://docs.google.com/spreadsheets/d/1xhITZQFCnzlAtP8SN_qNbSI04s8LaynPvzSH2norx2s/edit#gid=0).
+[Planificación económica inicial](https://docs.google.com/spreadsheets/d/1xhITZQFCnzlAtP8SN_qNbSI04s8LaynPvzSH2norx2s/edit#gid=0)
 
-[Planificacion económnica mensual](https://docs.google.com/spreadsheets/d/1_oqL6sDAsDiFndSmhrqa0KzgiQUYJh6UQJ64oFu0Cm0/edit#gid=0).
+[Planificacion económica mensual](https://docs.google.com/spreadsheets/d/1_oqL6sDAsDiFndSmhrqa0KzgiQUYJh6UQJ64oFu0Cm0/edit#gid=0)
 
 ### **Planificación del proyecto**
 
