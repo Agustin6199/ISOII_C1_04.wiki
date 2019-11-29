@@ -16,11 +16,11 @@ Una vez contamos con el anterior documento redactado asignamos cada requisito fu
 
 [Planificación según el Proceso Unificado de Desarrollo (Versión 1.1)](https://drive.google.com/file/d/1dk5CjaudYW8aguILm4WHK5oCfWJY9nUf/view)
 
-Tiempo después de realizar esta planificación nos dimos cuenta de que esta era incorrecta ya que la fecha de finalización del proyecto estaba a más de un mes de diferencia de la fecha de entrega de la práctica, por lo que modificamos esta planificación hasta obtener la última versión, la cual ha guiado todo el proyecto. En esta última versión se añadieron diferentes textos explicatorios con el fin de mejorar su comprensión. Podemos encontrar la última versión de la planificación en el siguiente enlace:
+Tiempo después de realizar esta planificación nos dimos cuenta de que esta era incorrecta ya que la fecha de finalización del proyecto estaba a más de un mes de diferencia de la fecha de entrega de la práctica, por lo que modificamos esta planificación hasta obtener la última versión, la cual ha guiado todo el proyecto. Podemos encontrar la última versión de la planificación en el siguiente enlace:
 
 [Planificación según el Proceso Unificado de Desarrollo (Versión 1.3)](https://drive.google.com/file/d/1Z3dvfihBhMLfxG4-v0y9rAIcHquaG0OK/view)
 
-En esta última versión se corrigió parcialmente el problema anterior mediante una reestimación del tiempo aproximado que nos conllevaría desarrollar cada Caso de Uso. Un gran error por nuestra parte ha sido el hecho de no corregir este error de forma total, para poder concluir el proyecto antes de la fecha de entrega de la práctica. Para esto tendríamos que haber dejado terminada de forma definitiva la planificación mucho antes, para así poder contar con mayor margen de tiempo para ejecutar el proyecto.
+En esta última versión además de añadir texto explicatorio para facilitar su comprensión, se corrigió parcialmente el problema anterior mediante una reestimación del tiempo aproximado que nos conllevaría desarrollar cada Caso de Uso. Un gran error por nuestra parte ha sido el hecho de no corregir este error de forma total, para poder concluir el proyecto antes de la fecha de entrega de la práctica. Para esto tendríamos que haber dejado terminada de forma definitiva la planificación mucho antes, para así poder contar con mayor margen de tiempo para ejecutar el proyecto.
 
 ### **Ejecución del proyecto**
 
