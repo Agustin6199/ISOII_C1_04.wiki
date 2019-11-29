@@ -7,9 +7,11 @@ IsoWare se dedica a la venta de licencias de software gracias al desarrollo de a
 
 ### **Plan económico**
 
-Hemos calculado el coste de la inversión inicial para establecer la empresa y el coste mensual tanto de personal como la oficina. Podemos encontrar la planificacion en el siguiente enlace:
+Hemos calculado el coste de la inversión inicial para establecer la empresa y el coste mensual tanto de personal como de la oficina. Podemos encontrar ambas planificaciones en el siguiente enlace:
 
 [Planificación económica inicial](https://docs.google.com/spreadsheets/d/1xhITZQFCnzlAtP8SN_qNbSI04s8LaynPvzSH2norx2s/edit#gid=0).
+
+[Planificacion económnica mensual] (https://docs.google.com/spreadsheets/d/1_oqL6sDAsDiFndSmhrqa0KzgiQUYJh6UQJ64oFu0Cm0/edit#gid=0).
 
 ### **Planificación del proyecto**
 
