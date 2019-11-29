@@ -4,7 +4,7 @@ Como definición, la **Gestión de Configuración** establece y protege la **int
 
 En primer lugar, se han **identificado y documentado** cada una de las características funcionales de los componentes.                 
 Después hemos **controlado** cualquier cambio realizado en las características de esos componentes.
-Luego, en una tabla hemos **registrado y descrito** cada cambio, a través de versiones, y su estado en la implementación.
+Luego, en una tabla hemos **registrado y descrito** cada cambio, a través de versiones, y su estado en la implementación.     
 Por último, hemos **verificado** la conformidad de estos componentes con respecto a los requisitos.
 
 
