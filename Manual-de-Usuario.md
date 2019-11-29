@@ -1,1 +1,0 @@
-En esta sección se encuentra el Manual de Usuario de nuestro proyecto.
