@@ -28,6 +28,10 @@ Una vez tuvimos la planificación bien definida, nos pusimos a desarrollar las d
 
 ### **Gestión de la Configuración del proyecto**
 
-La planificación de las actividades descritas en el CM se han completado tarde por lo tanto no se ha seguido esta planificación.
+Debido a que la definición del Plan de la Gestión de la Configuración se realizó cuando el proyecto ya se estaba llevando a cabo, la planificación de los elementos de la configuración no ha sido seguida a rajatabla. Para haber evitado esto, se tendría que haber definido el mencionado Plan de la Gestión de la Configuración en la fase de inicio, junto con la planificación del proyecto.
+
+En el siguiente enlace podemos encontrar el Plan de Gestión de la Configuración:
+
+[Plan de Gestión de la Configuración](https://drive.google.com/file/d/1ih1wKPzVlQFDzgNNAjCVKuunc9cl9uDd/view)
 
 ### **Evaluación de la Calidad**
