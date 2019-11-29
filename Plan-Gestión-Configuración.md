@@ -1,0 +1,1 @@
+En este enlace se encuentra el documento del Plan de Gestión de la Configuración: https://drive.google.com/open?id=1ih1wKPzVlQFDzgNNAjCVKuunc9cl9uDd
