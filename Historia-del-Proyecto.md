@@ -11,7 +11,7 @@ Hemos calculado el coste de la inversión inicial para establecer la empresa y e
 
 [Planificación económica inicial](https://docs.google.com/spreadsheets/d/1xhITZQFCnzlAtP8SN_qNbSI04s8LaynPvzSH2norx2s/edit#gid=0).
 
-[Planificacion económnica mensual] (https://docs.google.com/spreadsheets/d/1_oqL6sDAsDiFndSmhrqa0KzgiQUYJh6UQJ64oFu0Cm0/edit#gid=0).
+[Planificacion económnica mensual](https://docs.google.com/spreadsheets/d/1_oqL6sDAsDiFndSmhrqa0KzgiQUYJh6UQJ64oFu0Cm0/edit#gid=0).
 
 ### **Planificación del proyecto**
 
