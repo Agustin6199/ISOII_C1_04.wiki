@@ -1,1 +1,0 @@
-En esta sección se muestra el Plan de Configuración del proyecto.
